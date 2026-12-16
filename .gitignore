@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+orders_raw.csv
+dark_stores.csv
+orders_clean.csv
+qc.db
+.venv/
+
+# Local verification and backup files
+MY_*_OUTPUT.txt
+README_BACKUP.txt
+RUN_OUTPUTS.txt
+
+# Local verification and backup files
+MY_*_OUTPUT.txt
+README_BACKUP.txt
+RUN_OUTPUTS.txt
